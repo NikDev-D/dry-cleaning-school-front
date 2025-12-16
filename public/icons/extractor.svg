@@ -1,0 +1,110 @@
+<svg
+        width="340"
+        height="260"
+        viewBox="0 0 340 260"
+        xmlns="http://www.w3.org/2000/svg"
+>
+    <defs>
+        <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#2A123F"/>
+            <stop offset="55%" stop-color="#261039"/>
+            <stop offset="100%" stop-color="#190A2E"/>
+        </linearGradient>
+
+        <linearGradient id="highlightGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#F3E5F5" stop-opacity="0.05"/>
+            <stop offset="40%" stop-color="#F3E5F5" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#E1BEE7" stop-opacity="0.0"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Тень -->
+    <ellipse cx="170" cy="228" rx="125" ry="20" fill="#190A2E" opacity="0.35"/>
+
+    <!-- Нижний крупный блок -->
+    <rect
+            x="60"
+            y="110"
+            width="220"
+            height="110"
+            rx="18"
+            fill="url(#bodyGrad)"
+            stroke="#CE93D8"
+            stroke-width="3"
+    />
+
+    <!-- Верхний бак -->
+    <rect
+            x="85"
+            y="55"
+            width="170"
+            height="70"
+            rx="16"
+            fill="url(#bodyGrad)"
+            stroke="#E1BEE7"
+            stroke-width="3"
+    />
+
+    <!-- Прозрачный люк -->
+    <rect
+            x="120"
+            y="62"
+            width="100"
+            height="42"
+            rx="10"
+            fill="#190A2E"
+            stroke="#F3E5F5"
+            stroke-width="2.5"
+    />
+    <rect
+            x="126"
+            y="66"
+            width="88"
+            height="30"
+            rx="8"
+            fill="url(#highlightGrad)"
+            stroke="#E1BEE7"
+            stroke-width="1.5"
+    />
+
+    <!-- Панель -->
+    <rect
+            x="110"
+            y="138"
+            width="120"
+            height="30"
+            rx="5"
+            fill="#190A2E"
+            stroke="#CE93D8"
+            stroke-width="2"
+    />
+
+    <circle cx="125" cy="152" r="5" fill="#F3E5F5"/>
+    <circle cx="215" cy="152" r="6" fill="#CE93D8" stroke="#F3E5F5" stroke-width="1.5"/>
+
+    <!-- Ручки по бокам -->
+    <rect x="60" y="95" width="16" height="32" rx="5" fill="#190A2E" stroke="#F3E5F5" stroke-width="2"/>
+    <rect x="264" y="95" width="16" height="32" rx="5" fill="#190A2E" stroke="#F3E5F5" stroke-width="2"/>
+
+    <!-- Колёса -->
+    <circle cx="105" cy="218" r="16" fill="#190A2E" stroke="#E1BEE7" stroke-width="2"/>
+    <circle cx="105" cy="218" r="7" fill="#F3E5F5"/>
+
+    <circle cx="235" cy="218" r="16" fill="#190A2E" stroke="#E1BEE7" stroke-width="2"/>
+    <circle cx="235" cy="218" r="7" fill="#F3E5F5"/>
+
+    <!-- Лёгкий фронтальный блик -->
+    <path
+            d="
+      M 80 118
+      Q 110 110 170 110
+      Q 230 110 260 118
+      Q 250 140 230 150
+      Q 210 158 170 160
+      Q 130 158 110 150
+      Q 90 142 80 118
+    "
+            fill="url(#highlightGrad)"
+            opacity="0.6"
+    />
+</svg>

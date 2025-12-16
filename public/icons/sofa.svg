@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+    <!-- Тень под диваном -->
+    <ellipse cx="200" cy="200" rx="150" ry="18" fill="#00000033"/>
+
+    <!-- Верхняя спинка -->
+    <rect x="60" y="40" width="280" height="80" rx="20" ry="20"
+          fill="#041427" stroke="#9BD7FF" stroke-width="3"/>
+
+    <!-- Левая подушка спинки -->
+    <rect x="70" y="45" width="130" height="70" rx="18" ry="18"
+          fill="#071b33" stroke="#B3E5FC" stroke-width="2.5"/>
+    <!-- Правая подушка спинки -->
+    <rect x="200" y="45" width="130" height="70" rx="18" ry="18"
+          fill="#071b33" stroke="#B3E5FC" stroke-width="2.5"/>
+
+    <!-- Основное сиденье -->
+    <rect x="55" y="105" width="290" height="70" rx="18" ry="18"
+          fill="#05192b" stroke="#9BD7FF" stroke-width="3"/>
+
+    <!-- Левая сидушка -->
+    <rect x="65" y="110" width="135" height="60" rx="16" ry="16"
+          fill="#08233f" stroke="#C8F6FF" stroke-width="2.5"/>
+    <!-- Правая сидушка -->
+    <rect x="200" y="110" width="135" height="60" rx="16" ry="16"
+          fill="#08233f" stroke="#C8F6FF" stroke-width="2.5"/>
+
+    <!-- Левый подлокотник -->
+    <path d="
+    M 55 110
+    Q 35 110 35 130
+    L 35 165
+    Q 35 185 55 185
+    L 75 185
+    L 75 110
+    Z
+  " fill="#041427" stroke="#9BD7FF" stroke-width="3"/>
+
+    <!-- Правый подлокотник -->
+    <path d="
+    M 345 110
+    Q 365 110 365 130
+    L 365 165
+    Q 365 185 345 185
+    L 325 185
+    L 325 110
+    Z
+  " fill="#041427" stroke="#9BD7FF" stroke-width="3"/>
+
+    <!-- Нижняя передняя планка -->
+    <rect x="70" y="170" width="260" height="25" rx="8" ry="8"
+          fill="#03101f" stroke="#9BD7FF" stroke-width="3"/>
+
+    <!-- Ножки -->
+    <rect x="85" y="188" width="20" height="18" rx="4" ry="4"
+          fill="#9BD7FF"/>
+    <rect x="295" y="188" width="20" height="18" rx="4" ry="4"
+          fill="#9BD7FF"/>
+</svg>

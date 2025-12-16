@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 100 100">
+    <!-- фон клетки -->
+    <rect x="5" y="5" width="90" height="90" rx="10" ry="10"
+          fill="#190A2E" stroke="#CE93D8" stroke-width="2"/>
+
+    <!-- крупный химический символ -->
+    <text x="50" y="48"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="28"
+          fill="#F3E5F5">
+        H₂O₂
+    </text>
+
+    <!-- подпись снизу -->
+    <text x="50" y="78"
+          text-anchor="middle"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="10"
+          letter-spacing="1.5"
+          fill="#E1BEE7">
+        PEROXIDE
+    </text>
+</svg>

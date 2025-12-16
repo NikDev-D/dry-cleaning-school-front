@@ -1,0 +1,1 @@
+export { LessonDescription } from "./LessonDescription";
